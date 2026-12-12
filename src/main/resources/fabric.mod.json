@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "crystalforge",
+	"version": "${version}",
+	"name": "CrystalForge",
+	"description": "Client-side Crystal-PvP-Assistent: Obsidian + End Crystal platzieren und brechen, mit vollstaendigem ClickGUI.",
+	"authors": ["CrystalForge"],
+	"license": "CC0-1.0",
+	"icon": "assets/crystalforge/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.crystalforge.CrystalForgeClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
